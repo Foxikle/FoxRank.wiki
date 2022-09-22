@@ -1,0 +1,1 @@
+This repository and wiki is owned and operated by Foxikle.
