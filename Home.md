@@ -3,5 +3,10 @@
 *This guide assumes you already have a spigot server set up.*
 
 ## Step 1.
-Head over the the releases page found [here]()
+Head over the the releases page found [here](https://github.com/Foxikle/FoxRank/releases)
+Download the file and store it somewhere.
+
+## Step 2.
+If you're hosting your own server, navigate to the server directory.
+Move or paste the file `FoxRank v1.x` to the folder or directory named `plugins`
 
