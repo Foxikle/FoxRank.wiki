@@ -1,5 +1,5 @@
 # Welcome to the FoxRank wiki!
-### Here I will guide you through the installation of the FoxRank plugin.
+ here I will guide you through the installation of the FoxRank plugin.
 *This guide assumes you already have a spigot server set up.*
 
 ## Step 1.
@@ -7,6 +7,12 @@ Head over the the releases page found [here](https://github.com/Foxikle/FoxRank/
 Download the file and store it somewhere.
 
 ## Step 2.
-If you're hosting your own server, navigate to the server directory.
-Move or paste the file `FoxRank v1.x` to the folder or directory named `plugins`
+
+<details>
+  <summary>**Self Hosted server**</summary>
+  If you're hosting your own server, navigate to the server directory.
+Move or paste the file `FoxRank v1.x` to the folder or directory named `plugins`.
+</details>
+
+
 
