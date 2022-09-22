@@ -24,5 +24,12 @@ Download the file and store it somewhere.
   If you're using a server host, make sure to shut down your server. Navigate to your file manager. This might be called `sftp` or `ftps`. Click `upload file` and select the file your downloaded. It should be named something like `FoxRank v1.x`.
 </details>
 
+---
+## Step 2.
+You can now start up your server and enjoy your newly installed plugin. 
+
+###### *NOTE:* When you join the server your rank will be set to `DEFAULT`. To change this ***DO NOT*** edit the player's data file. Instead go to the file `FoxRank/config.yml`. Edit the line ``
+
+
 
 
