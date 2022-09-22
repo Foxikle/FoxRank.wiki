@@ -28,7 +28,24 @@ Download the file and store it somewhere.
 ## Step 2.
 You can now start up your server and enjoy your newly installed plugin. 
 
-###### *NOTE:* When you join the server your rank will be set to `DEFAULT`. To change this ***DO NOT*** edit the player's data file. Instead go to the file `FoxRank/config.yml`. Edit the line ``
+###### *NOTE:* When you join the server your rank will be set to `DEFAULT`. To change this ***DO NOT*** edit the player's data file. 
+Instead go to the file `FoxRank/config.yml`. Change the line `SetRankPermissions:` to `1`.  Reload or restart the server. Run the command `/setrank <RankID>` This will set your rank to the specified rank. Go back to your `config.yml` and change `SetRankPermissions:` to your desired powerlevel.
+
+<details>
+  <summary> PowerLevels </summary>
+
+- OWNER: 100
+- ADMIN: 90
+- MODERATOR: 80
+- YOUTUBE: 70
+- TWITCH: 70
+- MVP_PLUS: 65
+- MVP: 60
+- VIP_PLUS: 55
+- VIP: 50
+- DEFAULT: 1
+</details>
+
 
 
 
