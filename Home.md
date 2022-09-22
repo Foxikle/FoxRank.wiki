@@ -9,7 +9,8 @@ Download the file and store it somewhere.
 ## Step 2.
 
 <details>
-  <summary> ###Self Hosted servers </summary>
+  <summary> Self Hosted servers </summary>
+
   If you're hosting your own server, navigate to the server directory. Move or paste the file `FoxRank v1.x` to the folder or directory named `plugins`.
 </details>
 
