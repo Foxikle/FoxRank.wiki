@@ -41,8 +41,8 @@ Instead go to the file `FoxRank/config.yml`. Change the line `SetRankPermissions
 - TWITCH: 70
 - MVP_PLUS: 65
 - MVP: 60
-- VIP_PLUS: 55
-- VIP: 50
+- VIP_PLUS: 45
+- VIP: 40
 - DEFAULT: 1
 </details>
 
