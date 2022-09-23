@@ -5,7 +5,7 @@
 ---
 
 ## Step 1.
-Head over the the releases page found [here](https://github.com/Foxikle/FoxRank/releases)
+Head over the the releases page found [here](https://github.com/Foxikle/FoxRank/releases). 
 Download the file and store it somewhere.
 
 ---
