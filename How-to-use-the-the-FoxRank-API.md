@@ -3,12 +3,7 @@
 In order to use the FoxRank methods and API you must add it to your dependencies.
 
 If you're using maven add this code to your `pom.xml`.
-```xml
-<repository>
-    <id>jitpack.io</id>
-    <url>https://jitpack.io</url>
-</repository>
-```
+
 ```xml
 <dependency>
     <groupId>com.github.foxikle</groupId>
