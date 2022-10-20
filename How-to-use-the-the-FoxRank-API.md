@@ -4,18 +4,23 @@ In order to use the FoxRank methods and API you must add it to your dependencies
 
 If you're using maven add this code to your `pom.xml`.
 ```xml
-        <dependency>
-            <groupId>me.foxikle</groupId>
-            <artifactId>FoxRank</artifactId>
-            <version>0.1.5</version>
-            <scope>system</scope>
-            <systemPath>THIS IS YOUR FILEPATH OF YOUR SERVER PLUGINS FILE</systemPath>
-        </dependency>
+<repository>
+    <id>jitpack.io</id>
+    <url>https://jitpack.io</url>
+</repository>
+```
+```xml
+<dependency>
+    <groupId>com.github.foxikle</groupId>
+    <artifactId>FoxRank</artifactId>
+    <version>v1.6</version>
+</dependency>
 ```
 ###### NOTE: this is NOT for your final product. This is for BETA TESTING
 I will provide a proper repository later down the line
 ***
 Then you can use the methods.
+
 `Rank#getPrefix()`
 Returns a String of the specified Rank's prefix formatted with ChatColors
 
