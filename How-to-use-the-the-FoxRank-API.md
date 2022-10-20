@@ -16,30 +16,41 @@ If you're using maven add this code to your `pom.xml`.
 I will provide a proper repository later down the line
 ***
 Then you can use the methods.
-Rank#getPrefix()
+`Rank#getPrefix()`
 Returns a String of the specified Rank's prefix formatted with ChatColors
-Rank#getPowerLevel()
+
+`Rank#getPowerLevel()`
 Returns a int of the Specified Rank's power level.
-Rank#getRankID()
+
+`Rank#getRankID()`
 Returns a String in block capitols with the Rank's ID
-getRankFromString(String)
+
+`getRankFromString(String)`
 returns a Rank from the inputted String. If there is no match returns DEFAULT.
 
-##### RankedPlayer(Player player)
+`RankedPlayer(Player player)`
 Gets a RankedPlayer as an interface of Player.
-`RankedPlayer rp = new RankedPlayer(player);`
+
+`RankedPlayer rp = new RankedPlayer(Player);`
 Gets the Player's rank if they have one.
-##### RankedPlayer#setRank(Rank rank)
+
+`RankedPlayer#setRank(Rank)`
 Sets the player's rank
-##### RankedPlayer#getRank()
+
+`RankedPlayer#getRank()`
 Gets the Player's current Rank
-##### RankedPlayer#getPrefix()
+
+`RankedPlayer#getPrefix()`
 Returns a String of the specified Rank's prefix formatted with ChatColors
-##### RankedPlayer#getPowerLevel()
+
+`RankedPlayer#getPowerLevel()`
 Returns a int of the Specified Rank's power level.
-##### RankedPlayer#getRankID()
+
+`RankedPlayer#getRankID()`
 Returns a String in block capitols with the Rank's ID
-##### RankedPlayer#isVanished()
+
+`RankedPlayer#isVanished()`
 returns a Boolean of if the player is Vanished
-##### RankedPlayer#isNicked()
+
+`RankedPlayer#isNicked()`
 returns a Boolean of if the player is Nicked
