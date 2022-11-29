@@ -8,11 +8,11 @@ If you're using maven add this code to your `pom.xml`.
 <dependency>
     <groupId>com.github.foxikle</groupId>
     <artifactId>FoxRank</artifactId>
-    <version>v1.6</version>
+    <version>v1.6.x</version>
 </dependency>
 ```
-###### NOTE: this is NOT for your final product. This is for BETA TESTING
-I will provide a proper repository later down the line
+###### NOTE: This may be out dated, so check [here](https://github.com/Foxikle/FoxRank/packages/) for the latest releases.
+
 ***
 Then you can use the methods.
 
