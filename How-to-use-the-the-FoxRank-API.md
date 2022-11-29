@@ -25,11 +25,11 @@ Returns a int of the Specified Rank's power level.
 `Rank#getRankID()`
 Returns a String in block capitols with the Rank's ID
 
-`getRankFromString(String)`
+`Rank#getRankFromString(String)`
 returns a Rank from the inputted String. If there is no match returns DEFAULT.
 
-`RankedPlayer(Player player)`
-Gets a RankedPlayer as an interface of Player.
+`RankedPlayer(Player)`
+Gets a RankedPlayer as an interface of CustomPlayer. (NOT Player)
 
 `RankedPlayer rp = new RankedPlayer(Player);`
 Gets the Player's rank if they have one.
@@ -54,3 +54,19 @@ returns a Boolean of if the player is Vanished
 
 `RankedPlayer#isNicked()`
 returns a Boolean of if the player is Nicked
+
+`RankedPlayer#mutePlayer(Instant, String)`
+void, prevents player from using chat for the specified time.
+
+`RankedPlayer#unmutePlayer()`
+void, allows player to use the chat.
+
+`RankedPlayer#getMuteReason()`
+returns a String, the reason the player was muted. 
+###### NOTE: This is the LAST mute reason, even if the player is not currently muted.
+
+`RankedPlayer#getMuteDuration()`
+Returns an Instant until the player in unmuted. Returns 0, if the player is not muted.
+
+`RankedPlayer#getFormattedMuteDuration()`
+return a String formatted in d/h/m/s. Returns `0s` if the player is not muted.
